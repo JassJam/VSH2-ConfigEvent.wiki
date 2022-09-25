@@ -5,6 +5,7 @@
 "<enum>"
 {
 	"procedure"	 "ConfigEvent_SummonZombie"
+	"vsh2target"	 "player"
 	"minion can execute"	"false"	// allow mininos to execute weapons
 	"max players"	 "3"
 	"vampire"		 "10.0"	// steal 1/10 of victim's health on attack
@@ -35,6 +36,7 @@
 #### Arguments
 | Key  | Type | Description |
 | - | - | - |
+| vsh2target/target	| String | Target from string |
 | minion can execute	| Booelan | Whether the minions should receive ConfigEvent's callbacks |
 | max players		| Float | Max players to spawn as minions |
 | vampire		| Float | Steal hp by this value (damage/value) |
