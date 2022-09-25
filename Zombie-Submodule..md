@@ -13,18 +13,18 @@
 	"slay"			"true"  // slay when the owner dies
 	"no boss"		"true"  // dont summon as minion if the player was previously a boss
 	"delay"			"0.1"	// spawn minion after 'delay' seconds
-	"spawn"		 "false" // true to teleport directly to spawn
+	"spawn"		 	"false" // true to teleport directly to spawn
 	"info"
 	{
 		"<enum>"
 		{
-			"class"	 "soldier"
+			"class"	 	"soldier"
 			"health"	"450.0"
-			"model"	 "models/freak_fortress_2/seeman/seeldier_v0.mdl"
-			"text"  "You are now %N's minion! Attack the other team."
-			"classname"  "tf_weapon_bottle"
-			"attributes" "68 ; -1"
-			"index"	  "191"
+			"model"	 	"models/freak_fortress_2/seeman/seeldier_v0.mdl"
+			"text"  	"You are now %N's minion! Attack the other team."
+			"classname"  	"tf_weapon_bottle"
+			"attributes" 	"68 ; -1"
+			"index"	 	"191"
 			"ammo"		"-9"
 			"clip"		"-9"
 			"particle"	""
