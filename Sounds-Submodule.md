@@ -9,7 +9,7 @@
 	// depend on 	'event_type', usually 'player' for calling player, check 'vsh2hooks*.sp'
 	// 'target' will assume the 'player' is an entity index
 	// while 'vsh2target' will assume the 'player' is a client userid
-	"vsh2target"	"player"
+	"vsh2target"		"player"
 	//"target"		"player"
 	// 1 << 0 = target my team
 	// 1 << 1 = target other team
@@ -18,9 +18,10 @@
 	"flags"			"101"		// target my team and my minions only
 	
 	"distance"		"<800.0"	// less than 800.0 HU
-	//"distance"	"800.0"		// less than 800.0 HU
-	//"distance"	">800.0"	// more than 800.0 HU
-	"sound"		   "..."   // path or name depending on 'type'
+	//"distance"		"800.0"		// less than 800.0 HU
+	//"distance"		">800.0"	// more than 800.0 HU
+
+	"sound"		 	 "..."   // path or name depending on 'type'
 	"channel"		""  // SNDCHAN_VOICE = 2
 	"level"			""  // SNDLEVEL_TRAFFIC = 75
 	"volume"		""  // SNDVOL_NORMAL = 1.0
@@ -28,14 +29,16 @@
 	"origin"		""  // false, use NULL_VECTOR
 	"follow"		""  // true
 	"time"			"0.0"  // either delay for ambient sounds or duration for game sounds
-	"filter"		 "myself"	// only emit to myself 'EmitSoundToClient'
-	//"filter"		 "group"	// only emit to group of people based on distance 'EmitSound'
-	//"filter"		 "all"	// emit to everyone 'EmitSoundToAll'
-	"type"			  "generic"
-	//"type"			"game"
-	//"type"			"stop"
-	//"type"			"ambient"
-	//"type"			"game_ambient"
+
+	"filter"		"myself"	// only emit to myself 'EmitSoundToClient'
+	//"filter"		"group"	// only emit to group of people based on distance 'EmitSound'
+	//"filter"		"all"	// emit to everyone 'EmitSoundToAll'
+
+	"type"			"generic"
+	//"type"		"game"
+	//"type"		"stop"
+	//"type"		"ambient"
+	//"type"		"game_ambient"
 }
 ```
 #### Arguments
