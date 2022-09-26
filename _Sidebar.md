@@ -5,6 +5,7 @@
 **TFCond Submodule**
 
 * [TF Condition (Self)](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/TFCond-Submodule#configevent_shahanshah)
+* [TF Condition (Area)](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/TFCond-Submodule#configevent_manageareatfcond)
 
 **Screen Shake Submodule**
 
