@@ -1,4 +1,4 @@
-## **ConfigEvent_Shahanshah**
+## **ConfigEvent_AddSelfTFCond**
 
 ### Structure
 ```
