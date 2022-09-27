@@ -7,6 +7,16 @@
 * [TF Condition (Self)](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/TFCond-Submodule#configevent_shahanshah)
 * [TF Condition (Area)](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/TFCond-Submodule#configevent_manageareatfcond)
 
+**Property Submodule**
+
+* [Get Property](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Property-Submodule#configevent_getprop)
+* [Set Property](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Property-Submodule#configevent_setprop)
+
+**Rage Submodule**
+
+* [Give Rage](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Rage-Submodule#configevent_giverage)
+* [View Rage](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Rage-Submodule#configevent_viewrage)
+
 **Screen Shake Submodule**
 
 * [Screen Shake (Self)](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Shake-Submodule#configevent_screenshake)
