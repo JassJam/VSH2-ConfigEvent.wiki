@@ -4,7 +4,6 @@
 ```
 "<enum>"
 {
-	// apply screen shake to targets
 	"procedure"  "ConfigEvent_GiveRage"
 
 	// depend on 	'event_type', usually 'player' for calling player, check 'vsh2hooks*.sp'
@@ -29,7 +28,6 @@
 ```
 "<enum>"
 {
-	// apply screen shake to targets
 	"procedure"  "ConfigEvent_ViewRage"
 
 	// depend on 	'event_type', usually 'player' for calling player, check 'vsh2hooks*.sp'
