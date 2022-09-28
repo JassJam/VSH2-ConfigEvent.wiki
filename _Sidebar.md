@@ -17,6 +17,16 @@
 * [Give Rage](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Rage-Submodule#configevent_giverage)
 * [View Rage](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Rage-Submodule#configevent_viewrage)
 
+**Ammo Submodule**
+
+* [Add Clip](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Ammo-Submodule#configevent_addclip)
+* [Add Ammo](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Ammo-Submodule#configevent_addammo)
+* [Set Energy](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Ammo-Submodule#configevent_setclipenergy)
+
+**AimTarget Submodule**
+
+* [Get Aim Target](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/AimTarget-Submodule)
+
 **Screen Shake Submodule**
 
 * [Screen Shake (Self)](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Shake-Submodule#configevent_screenshake)
