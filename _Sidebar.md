@@ -27,6 +27,17 @@
 
 * [Get Aim Target](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/AimTarget-Submodule)
 
+**Attribute Submodule**
+
+* [Add Attribute](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Attribute-Submodule#configevent_addattribplayer)
+* [Set Attribute Weapon](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Attribute-Submodule#configevent_setattribwep)
+* [Remove Attribute weapon](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Attribute-Submodule#configevent_removeattribwep)
+
+**Airblast Submodule**
+
+* [Airblast Cooldown](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Airblast-Submodule#configevent_airblast)
+* [Airblast Cooldown HUD](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Airblast-Submodule#configevent_airblast_hud)
+
 **Screen Shake Submodule**
 
 * [Screen Shake (Self)](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Shake-Submodule#configevent_screenshake)
