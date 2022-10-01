@@ -25,7 +25,6 @@
 ```
 "<enum>"
 {
-	// Apply upd
 	"procedure"  "ConfigEvent_ChainStab_Stabbed"
 
 	// depend on 	'event_type', usually 'player' for calling player, check 'vsh2hooks*.sp'
