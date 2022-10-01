@@ -4,7 +4,6 @@
 ```
 "<enum>"
 {
-	// Apply upd
 	"procedure"  "ConfigEvent_ManageSelfTFCond"
 
 	// depend on 	'event_type', usually 'player' for calling player, check 'vsh2hooks*.sp'
@@ -46,7 +45,6 @@
 ```
 "<enum>"
 {
-	// Apply upd
 	"procedure"  "ConfigEvent_ManageAreaTFCond"
 
 	// depend on 	'event_type', usually 'player' for calling player, check 'vsh2hooks*.sp'
