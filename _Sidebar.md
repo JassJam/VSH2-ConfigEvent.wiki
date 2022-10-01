@@ -2,6 +2,10 @@
 
 * [Home](https://github.com/01Pollux/VSH2-ConfigEvent/wiki)
 
+**Downloads Submodule**
+
+* [Downloads/Precache](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Downloads-Submodule#configevent_download)
+
 **TFCond Submodule**
 
 * [TF Condition (Self)](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/TFCond-Submodule#configevent_shahanshah)
@@ -50,3 +54,8 @@
 **Sounds Submodule**
 
 * [Emit Sound](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Sounds-Submodule#configevent_emitsound)
+
+**Chainstab Submodule**
+
+* [Chainstab Increment](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Chainstab-Submodule#configevent_chainstab_stabbed)
+* [Chainstab Reset](https://github.com/01Pollux/VSH2-ConfigEvent/wiki/Chainstab-Submodule#configevent_chainstab_reset)
